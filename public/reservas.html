@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+  <h1> Sistema de Reservas hotel trivago</h1>
+    <form id="formUsuario", method="POST", action="/reservar">
+  <!--Aquí el usuario debe registrar su nombre-->
+
+  <form id="Formulario">
+
+  <label for="nombre">Nombre</label>
+  <input id="nombre" type="text" name="nombre" placeholder="ingrese su nombre...">
+  <br><br>
+
+  <!--Aquí el usuario debe registrar su apellido-->
+
+  <label for="apellido">Apellido</label>
+  <input id="apellido" type="text" name="apellido" placeholder="ingrese su apellido...">
+  <br><br>
+
+  <!--Aquí el usuario debe registrar su rut-->
+
+  <label for="rut">Rut</label>
+  <input id="rut" type="text" name="rut" required placeholder="ingrese su rut...">
+  <br><br>
+
+  <!--Aquí el usuario debe registrar su correo-->
+
+  <label for="correo">Correo</label>
+  <input id="correo" type="email" name="correo" required placeholder="ingrese su correo...">
+  <br><br>
+
+
+   <h2>Ingrese Reserva</h2>
+
+    <!--Aquí el usuario debe registrar el tipo de habitación que quiera-->
+
+  <label for="habitación">Tipo de Habitación</label>
+  <select id="Habitaciones" name="Habitaciones">
+    <option value="">Selecciona una habitación</option>
+    <option value="Individual">Individual</option>
+    <option value="Matrimonial">Matrimonial</option>
+    <option value="Elite">Elite</option>
+  </select>
+
+  <br><br>
+
+  <!--Aquí el usuario debe registrar la fecha habitación que quiera-->
+
+  <label for="fechareserva">Fecha de Reserva</label>
+  <input id="fechareserva" name="fechareserva" type="text" placeholder="ingrese la fecha de reserva...">
+  <br><br>
+
+  <input type="submit" value="Reservar">
+
+</form>
+
+    <table>
+  <tr>
+    <th>Hoteles</th>
+    <th>Precio</th>
+    <th>Cantidad personas</th>
+  </tr>
+  <tr>
+    <td>Simonelbord Roms</td>
+    <td>100.000 pesos</td>
+    <td>4 maximo </td>
+  </tr>
+   <tr>
+    <td>MamaHamer Hotels</td>
+    <td>250.000 pesos</td>
+    <td>10 maximo</td>
+  </tr> 
+  <tr>
+    <td>Del DelCantHoteles</td>
+    <td>50 mil pesos</td>
+    <td>2 maximo</td>
+  </tr>
+
+</table>
+</body>
+</html>

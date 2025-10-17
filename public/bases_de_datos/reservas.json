@@ -1,0 +1,32 @@
+[
+  {
+    "reserva_1": {
+      "datos_cliente": {
+        "nombre": "simon",
+        "Apellido": "barros",
+        "Correo": "correopulento@gmail.com",
+        "rut": "21365479-4"
+      },
+      "datos_reserva": {
+        "tipo_habitacion": "matrimonial",
+        "fecha_reserva": "10-05-2025",
+        "precio": "500.000"
+      }
+    }
+  },
+  {
+    "reserva_2": {
+      "datos_cliente": {
+        "nombre": "pedro",
+        "Apellido": "barros",
+        "Correo": "algo@gmail.com",
+        "rut": "45.451.264-5"
+      },
+      "datos_reserva": {
+        "tipo_habitacion": "Individual",
+        "fecha_reserva": "12/01/2026",
+        "precio": "700.000"
+      }
+    }
+  }
+]
